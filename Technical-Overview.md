@@ -1,3 +1,9 @@
+# How it works
+
+Redlines displays a borderless and titlebar-less transparent window above all other apps on which it renders useful UI properties. It obtains those UI properties using [Windows UI Automation](https://docs.microsoft.com/en-us/dotnet/framework/ui-automation/ui-automation-overview) APIs. Whenever the user clicks or hovers at a location for a period of time, Redlines queries the UI element at that location on the screen and presents its properties.
+
+# Tech Stack
+
 ## C#
 - Great Visual Studio integration
 - Fast development speed
