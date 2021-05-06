@@ -1,1 +1,1 @@
-Welcome to the redlines wiki!
+Welcome to the Outlines wiki!
