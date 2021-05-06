@@ -8,11 +8,11 @@
 2. Launch a command prompt as admin.
 3. Run `makecert -r -pe -n "CN=Test Certificate - For Internal Use Only" -ss PrivateCertStore testcert.cer`
 4. Run `certmgr.exe -add testcert.cer -s -r localMachine root`
-5. Run `SignTool sign /v /s PrivateCertStore /n "Test Certificate - For Internal Use Only" /tr http://timestamp.digicert.com <RedlinesApp.exe file path>`
+5. Run `SignTool sign /v /s PrivateCertStore /n "Test Certificate - For Internal Use Only" /tr http://timestamp.digicert.com <OutlinesApp.exe file path>`
 
 ## Install the app in a secure location
-1. Create a folder called `redlines` in `C:\Program Files (x86)\`.
-2. Once signed, copy `RedlinesApp.exe`, `Redlines.dll`, and `Redlines.exe.config` to `C:\Program Files (x86)\redlines\`.
+1. Create a folder called `outlines` in `C:\Program Files (x86)\`.
+2. Once signed, copy `OutlinesApp.exe`, `Outlines.dll`, and `OutlinesApp.exe.config` to `C:\Program Files (x86)\outlines\`.
 
 ## Launch the app
 1. The app will request to run as administrator, accept.
