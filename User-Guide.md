@@ -1,6 +1,6 @@
 ### Installing Outlines
 
-1. Download `outlines.zip` of the latest release from the [Releases page](https://github.com/Remi05/outlines/releases), or [click here](https://github.com/Remi05/outlines/releases/download/v0.2-alpha/outlines.zip).
+1. Download `outlines.zip` in the Assets section of the latest release from the [Releases page](https://github.com/Remi05/outlines/releases), or [click here](https://github.com/Remi05/outlines/releases/download/v0.2-alpha/outlines.zip).
 2. Extract the downloaded `outlines.zip` folder.
 3. In the extracted folder, right-click `installer.cmd` and select `Run as administrator`.
 4. Wait for Outlines to finish installing, it should launch automatically. 
