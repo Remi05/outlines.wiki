@@ -20,4 +20,4 @@ Outlines displays a borderless and titlebar-less transparent window above all ot
 - Allows for obtaining element position and dimensions
 - Allows for obtaining text element properties (font family, font size, font weight, foreground color)
 
-## .NET Framework
+## .NET Core
