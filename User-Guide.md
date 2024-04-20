@@ -1,10 +1,8 @@
 ### Selecting a UI element
-You can select a UI element by **clicking** on it. 
-
-To **avoid accidently invoking** the element in question, you can **hold the Left Control key down**, this will show a dimming layer capturing any involuntary input to UI below it.
+You can select a UI element by **hovering** over it. 
 
 ### Targeting a UI element
-You can target a UI element by **hovering** over it for a certain amount of time (75ms by default).
+You can target a UI element by holding the left Shift key and **hovering** over the element. This will "lock" the Selected element, allowing you to view the distance between the Selected and Target elements, and their alignment. "Locking" the Selected element also allows for copying the element's properties by clicking on them in the Properties panel.
 
 ### Launching the app with a keyboard shortcut
 1. Create a Desktop shortcut for the app.
