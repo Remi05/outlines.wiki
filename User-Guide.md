@@ -2,7 +2,7 @@
 You can select a UI element by **hovering** over it. 
 
 ### Targeting a UI element
-You can target a UI element by holding the left Shift key and **hovering** over the element. This will "lock" the Selected element, allowing you to view the distance between the Selected and Target elements, and their alignment. "Locking" the Selected element also allows for copying the element's properties by clicking on them in the Properties panel.
+You can target a UI element by **holding the left Shift key** and **hovering** over the element. This will "lock" the Selected element, allowing you to view the distance between the Selected and Target elements, and their alignment. "Locking" the Selected element also allows for copying the element's properties by clicking on them in the Properties panel.
 
 ### Launching the app with a keyboard shortcut
 1. Create a Desktop shortcut for the app.
